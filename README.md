@@ -14,10 +14,3 @@ Used for unordered lists
 Used for ordered lists
 # p
 Paragraph of different items
-# HTML Structure
-<!DOCTYPE html>
-<html>
-<head>
-<title></title>
-</head><body>
-</body></html>
