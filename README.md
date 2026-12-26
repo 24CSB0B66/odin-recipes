@@ -1,7 +1,6 @@
 # Odin-Recipes
 This project will demontrate the uses of various HTML tags and how are they used
 # Tags Demonstrated
-
 # h1
 Used for headings and main titles
 # h2
@@ -20,7 +19,5 @@ Paragraph of different items
 <html>
 <head>
 <title></title>
-</head>
-<body>
-</body>
-</html>
+</head><body>
+</body></html>
